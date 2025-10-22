@@ -1,0 +1,211 @@
+LOGIN ATTEMPT:<br>Username: iwak<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 5<br>username: iwak<br>password (database): 000000<br>password (input): 000000<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 5<br>SESSION username: iwak<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [checkout_data] => Array
+        (
+            [order_id] => ORD-20250930164353-7508
+            [id_ringkas] => 13
+            [nama] => galih
+            [telepon] => +626262629
+            [alamat] => kediri
+            [gmail] => 
+            [metode_bayar] => tunai
+            [catatan] => 
+            [items] => Array
+                (
+                    [5] => Array
+                        (
+                            [id_produk] => 5
+                            [nama] => CLASSIC ICED COFFEE
+                            [harga] => 23000
+                            [image] => assets/img/products-coffee-5.png
+                            [qty] => 1
+                        )
+
+                    [1] => Array
+                        (
+                            [id_produk] => 1
+                            [nama] => ICED COFFEE MOCHA
+                            [harga] => 22000
+                            [image] => assets/img/products-coffee-1.png
+                            [qty] => 1
+                        )
+
+                )
+
+            [subtotal] => 45000
+            [tax] => 4950
+            [total] => 49950
+            [tanggal] => 2025-09-30 16:43:53
+        )
+
+    [last_order_id] => ORD-20250930164353-7508
+    [user_id] => 3
+    [username] => iwak
+    [role] => customer
+    [nama] => 1
+    [discount] => 10
+    [admin_id] => 
+    [admin_username] => admin
+    [customer_id] => 5
+)
+LOGIN ATTEMPT:<br>Username: 1<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 3<br>username: 1<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 3<br>SESSION username: 1<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [customer_id] => 3
+    [username] => 1
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: fadil<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 4<br>username: fadil<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 4<br>SESSION username: fadil<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [customer_id] => 4
+    [username] => fadil
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: fadil<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 4<br>username: fadil<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 4<br>SESSION username: fadil<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [admin_id] => 
+    [admin_username] => admin
+    [role] => customer
+    [customer_id] => 4
+    [username] => fadil
+)
+LOGIN ATTEMPT:<br>Username: fadil<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 4<br>username: fadil<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 4<br>SESSION username: fadil<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [id_produk] => 1
+                    [nama] => ICED COFFEE MOCHA
+                    [harga] => 22000
+                    [image] => assets/img/products-coffee-1.png
+                    [qty] => 1
+                )
+
+        )
+
+    [customer_id] => 4
+    [username] => fadil
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: fadil<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 4<br>username: fadil<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 4<br>SESSION username: fadil<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [customer_id] => 4
+    [username] => fadil
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: fadil<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 6<br>username: fadil<br>password (database): 098765<br>password (input): 098765<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 6<br>SESSION username: fadil<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [customer_id] => 6
+    [username] => fadil
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: untuksegalarasa<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 8<br>username: untuksegalarasa<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 8<br>SESSION username: untuksegalarasa<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [customer_id] => 8
+    [username] => untuksegalarasa
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: untuksegalarasa<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 8<br>username: untuksegalarasa<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 8<br>SESSION username: untuksegalarasa<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+            [1] => Array
+                (
+                    [id_produk] => 1
+                    [nama] => ICED COFFEE MOCHA
+                    [harga] => 22000
+                    [image] => assets/img/products-coffee-1.png
+                    [qty] => 1
+                )
+
+        )
+
+    [customer_id] => 8
+    [username] => untuksegalarasa
+    [role] => customer
+)
+LOGIN ATTEMPT:<br>Username: ahmadzaki<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 7<br>username: ahmadzaki<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 7<br>SESSION username: ahmadzaki<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [admin_id] => 
+    [admin_username] => admin
+    [role] => customer
+    [customer_id] => 7
+    [username] => ahmadzaki
+)
+LOGIN ATTEMPT:<br>Username: ahmadzaki<br>Password: ******<br>Login Type: member<br><br>QUERYING customer TABLE...<br>SQL: SELECT * FROM customer WHERE username = ?<br>Rows found: 1<br><br>CUSTOMER FOUND:<br>id_customer: 7<br>username: ahmadzaki<br>password (database): 123456<br>password (input): 123456<br>Match: YES ✓<br><br>PASSWORD VERIFIED! Setting session...<br>SESSION customer_id: 7<br>SESSION username: ahmadzaki<br>SESSION role: customer<br><br>REDIRECTING TO index.php...<br>
+
+Full SESSION:
+Array
+(
+    [cart] => Array
+        (
+        )
+
+    [admin_id] => 
+    [admin_username] => admin
+    [role] => customer
+    [customer_id] => 7
+    [username] => ahmadzaki
+)
